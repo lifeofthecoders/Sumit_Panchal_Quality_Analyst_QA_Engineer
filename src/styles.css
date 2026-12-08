@@ -391,3 +391,188 @@ a.button:focus-visible,
     animation: none;
   }
 }
+
+
+/* Position the hero caption completely below the portrait */
+.portrait-stage {
+  overflow: visible !important;
+}
+
+.portrait-stage .portrait-caption {
+  position: absolute !important;
+  left: 0;
+  right: 0;
+  bottom: -30px !important;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  padding: 10px 8px;
+
+  color: #f2efeb !important;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  line-height: 1.5;
+  text-align: center;
+
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(227, 43, 60, 0.10),
+    transparent
+  );
+
+  opacity: 1 !important;
+  visibility: visible !important;
+  z-index: 10;
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.25);
+}
+
+/* Mobile positioning */
+@media (max-width: 680px) {
+  .portrait-stage {
+    margin-bottom: 30px;
+  }
+
+  .portrait-stage .portrait-caption {
+    bottom: -28px !important;
+    font-size: 7px;
+    letter-spacing: 0.10em;
+  }
+}
+
+
+/* SUMIT PANCHAL® — animate only towards the right */
+
+.footer-brand-block .footer-logo {
+  display: inline-block;
+  width: max-content;
+  max-width: 100%;
+  white-space: nowrap;
+  flex-shrink: 0;
+
+  transform-origin: left center;
+
+  transition:
+    color 0.3s ease,
+    transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+    letter-spacing 0.35s ease;
+}
+
+.footer-brand-block .footer-logo:hover,
+.footer-brand-block .footer-logo:focus-visible {
+  color: var(--red) !important;
+  transform: translateX(0) scale(1.16);
+  letter-spacing: 0.34em;
+}
+
+/* Keep registered trademark synchronized */
+.footer-brand-block .footer-logo span {
+  display: inline-block;
+  white-space: nowrap;
+  transition: color 0.3s ease;
+}
+
+.footer-brand-block .footer-logo:hover span,
+.footer-brand-block .footer-logo:focus-visible span {
+  color: var(--red) !important;
+}
+
+/* Prevent footer layout changes */
+.footer-brand-block {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-brand-block .footer-logo,
+  .footer-brand-block .footer-logo span {
+    transition: none !important;
+  }
+}
+
+
+/* Viewport consistency: prevent any section or child grid from widening the page. */
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+body {
+  position: relative;
+}
+header,
+main,
+section,
+footer,
+.site-footer,
+.hero,
+.section {
+  max-width: 100%;
+  min-width: 0;
+}
+.wrap {
+  min-width: 0;
+}
+.header {
+  width: 100%;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.hero-grid > *,
+.section-head > *,
+.about-grid > *,
+.project-grid > *,
+.skill-grid > *,
+.timeline > *,
+.credential-grid > *,
+.footer-grid > *,
+.contact-inner > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.credential-grid {
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.credential-card {
+  width: 100%;
+  min-width: 0;
+  grid-template-columns: minmax(0, 130px) minmax(0, 1fr) 16px;
+}
+.credential-card > div,
+.credential-card h3,
+.credential-card small {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+img,
+video,
+svg,
+canvas {
+  max-width: 100%;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+a,
+button,
+span {
+  overflow-wrap: break-word;
+}
+@media (max-width: 900px) {
+  .credential-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 600px) {
+  .credential-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
