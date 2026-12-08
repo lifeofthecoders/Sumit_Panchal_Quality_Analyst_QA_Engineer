@@ -35,7 +35,7 @@ const experience=[
 'Prepared manual test cases in Microsoft Excel and documented bugs in Word and Excel formats.',
 'Used bug-tracking and project collaboration tools including Mantis, Redmine, and Trello; also worked with BrowserStack.'
 ]},
-{company:'Niharika Softweb Solutions Pvt. Ltd.',role:'Application Support Engineer',place:'Website & Data Operations · New Sachivalaya, Gandhinagar',period:'01 December 2018 - 31 December 2020',points:[
+{company:'Niharika Softweb Solutions Pvt. Ltd.',role:'Application Support Engineer',place:'Website & Data Operations · New Sachivalaya, Gandhinagar',period:'December 2018 - December 2020',points:[
 'Managed website content and online data for a government-related project, including entering, updating, and maintaining information on the website.',
 'Provided application support to users at New Sachivalaya, Gandhinagar, helping maintain smooth day-to-day website and data operations.',
 'Assisted users with maintaining and updating their online records and resolving routine data-related issues.',
